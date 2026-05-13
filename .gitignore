@@ -17,3 +17,8 @@ node_modules/
 .vscode/settings.json
 
 .claude/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
