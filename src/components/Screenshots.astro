@@ -1,0 +1,126 @@
+---
+const shots = [
+  {
+    src: "/screenshots/search-results.png",
+    alt: "Search results screen",
+    caption: "Search the full database instantly",
+  },
+  {
+    src: "/screenshots/sheet-music.png",
+    alt: "Sheet music view",
+    caption: "Sheet music and audio",
+    featured: true,
+  },
+  {
+    src: "/screenshots/advanced-filters.png",
+    alt: "Advanced filters",
+    caption: "Filter by parts or voicing",
+  },
+];
+---
+
+<section class="screenshots section" aria-labelledby="screenshots-heading">
+  <div class="container">
+    <h2 id="screenshots-heading" class="screenshots__heading">
+      See it in action
+    </h2>
+    <div class="screenshots__row">
+      {
+        shots.map((shot) => (
+          <div
+            class={`screenshots__item${shot.featured ? " screenshots__item--featured" : ""}`}
+          >
+            <div class="phone-frame">
+              <img src={shot.src} alt={shot.alt} class="phone-screenshot" />
+            </div>
+            <p class="screenshots__caption">{shot.caption}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .screenshots {
+    background-color: var(--color-surface);
+    overflow: hidden;
+  }
+
+  .screenshots__heading {
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
+
+  .screenshots__row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 2rem;
+  }
+
+  .screenshots__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    flex: 0 0 auto;
+    transform: translateY(24px);
+  }
+
+  .screenshots__item--featured {
+    transform: translateY(0);
+    z-index: 1;
+  }
+
+  .phone-frame {
+    background-color: #111;
+    border-radius: 44px;
+    padding: 10px;
+    box-shadow:
+      0 24px 64px rgba(139, 31, 63, 0.15),
+      0 4px 20px rgba(0, 0, 0, 0.22);
+    width: 210px;
+  }
+
+  .screenshots__item--featured .phone-frame {
+    width: 240px;
+    box-shadow:
+      0 32px 80px rgba(139, 31, 63, 0.22),
+      0 8px 24px rgba(0, 0, 0, 0.28);
+  }
+
+  .phone-screenshot {
+    width: 100%;
+    border-radius: 36px;
+    display: block;
+  }
+
+  .screenshots__caption {
+    font-size: 0.875rem;
+    color: var(--color-on-surface-muted);
+    text-align: center;
+    max-width: 18ch;
+  }
+
+  @media (max-width: 768px) {
+    .screenshots__row {
+      flex-direction: column;
+      align-items: center;
+      gap: 2.5rem;
+    }
+
+    .screenshots__item,
+    .screenshots__item--featured {
+      transform: none;
+    }
+
+    .phone-frame,
+    .screenshots__item--featured .phone-frame {
+      width: 220px;
+      box-shadow:
+        0 20px 48px rgba(139, 31, 63, 0.15),
+        0 4px 16px rgba(0, 0, 0, 0.2);
+    }
+  }
+</style>
