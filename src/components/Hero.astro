@@ -200,3 +200,14 @@
     }
   }
 </style>
+
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelector('.badge--apple')?.addEventListener('click', function () {
+      window.posthog?.capture('app_store_download_clicked');
+    });
+    document.querySelector('.badge--google')?.addEventListener('click', function () {
+      window.posthog?.capture('google_play_download_clicked');
+    });
+  });
+</script>

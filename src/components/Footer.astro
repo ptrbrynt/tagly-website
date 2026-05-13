@@ -16,12 +16,14 @@ const year = new Date().getFullYear();
       <a
         href="https://github.com/ptrbrynt/tagly"
         target="_blank"
-        rel="noopener noreferrer">GitHub</a
+        rel="noopener noreferrer"
+        id="footer-github">GitHub</a
       >
       <a
         href="https://barbershoptags.com"
         target="_blank"
-        rel="noopener noreferrer">barbershoptags.com</a
+        rel="noopener noreferrer"
+        id="footer-barbershoptags">barbershoptags.com</a
       >
     </nav>
   </div>
@@ -115,3 +117,14 @@ const year = new Date().getFullYear();
     }
   }
 </style>
+
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.getElementById('footer-github')?.addEventListener('click', function () {
+      window.posthog?.capture('github_link_clicked');
+    });
+    document.getElementById('footer-barbershoptags')?.addEventListener('click', function () {
+      window.posthog?.capture('barbershoptags_link_clicked');
+    });
+  });
+</script>
