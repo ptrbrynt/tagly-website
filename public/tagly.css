@@ -247,3 +247,46 @@
 }
 @media (max-width: 1023px) { #questions .tg-about .tg-about__phone { display: none; } }
 @media (min-width: 1024px) { .tg-shot { width: 1000px; } }
+
+
+/* ---------- the hero's iPad: Tagly's own search screen in an iPad bezel ---------- */
+.tg-win.tg-ipad { border: 10px solid #121012; border-radius: 30px; background: #fff; }
+.tg-status { display: flex; justify-content: space-between; align-items: center; height: 30px; padding: 0 var(--ly-cut-room, 20px) 0 20px; font-size: 13px; }
+.tg-status b { font-weight: 600; margin-right: 4px; }
+.tg-status__icons { display: flex; align-items: center; gap: 6px; }
+.tg-batt { width: 22px; height: 11px; border-radius: 3px; background: #34c759; box-shadow: 0 0 0 1.5px rgb(0 0 0 / .25); }
+.tg-ipad .tg-win__body { grid-template-columns: 260px minmax(0, 1fr); min-height: 620px; }
+.tg-ipad .tg-side { display: block; padding: 0; border-right: 1px solid var(--tg-line); background: #fbfafb; }
+.tg-side__title { display: grid; grid-template-columns: 1fr auto; align-items: center; height: 44px; padding: 0 12px 0 48px; text-align: center; font-size: 16px; }
+.tg-side__title b { font-weight: 600; }
+.tg-round { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px var(--tg-line); }
+.tg-ipad .tg-field { width: auto; margin: 4px 12px 0; height: 36px; background: #fff; box-shadow: 0 0 0 1px var(--tg-line), 0 4px 12px -8px rgb(0 0 0 / .3); }
+.tg-clear { width: 14px; height: 14px; margin-left: auto; border-radius: 50%; background: #1d1a1c; }
+.tg-side__tools { display: flex; justify-content: space-between; align-items: center; padding: 12px 12px 10px; border-bottom: 1px solid var(--tg-line); }
+.tg-help { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 500; color: var(--tg-accent); }
+.tg-ipad .tg-side .tg-rows { background: #eef0f3; }
+.tg-ipad .tg-side .tg-row { padding: 9px 12px; }
+.tg-ipad .tg-side .tg-row.is-on { background: #e3d3da; }
+.tg-ipad .tg-main { display: grid; align-content: start; gap: 18px; padding: 10px var(--ly-cut-room, 20px) 0 20px; }
+.tg-main__tag { text-align: center; }
+.tg-main__tag b { display: block; font-size: 14px; font-weight: 600; }
+.tg-main__tag small { display: block; font-size: 12px; color: var(--tg-muted); }
+.tg-main__score { width: 100%; height: auto; display: block; }
+@media (max-width: 1023px) { .tg-ipad .tg-win__body { grid-template-columns: 240px minmax(0, 1fr); } }
+/* a phone: the iPad's list column alone */
+@media (max-width: 639px) {
+  .tg-win.tg-ipad { border-width: 8px; border-radius: 24px; }
+  .tg-ipad .tg-win__body { grid-template-columns: minmax(0, 1fr); }
+  .tg-ipad .tg-side { display: block; border-right: 0; }
+  .tg-ipad .tg-main { display: none; }
+}
+/* the note card sits on the iPad's list column, inside its edges */
+.hero__art > .ly-piece--note { left: calc(var(--s-8) + 16px); width: 244px; }
+.hero__art > .ly-piece--note .tg-player { gap: 8px; padding: 0 12px; }
+.tg-side__tools { padding-right: 12px; }
+@media (max-width: 639px) {
+  .tg-ipad .tg-side__title, .tg-ipad .tg-side__tools { display: none; }
+  .tg-ipad .tg-field { margin: 4px var(--ly-cut-room, 48px) 10px 12px; }
+  .tg-status { padding-right: var(--ly-cut-room, 48px); }
+  .tg-ipad .tg-side .tg-row { padding-right: var(--ly-cut-room, 48px); }
+}
