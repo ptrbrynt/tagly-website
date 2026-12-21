@@ -1,165 +1,51 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
 ---
 
 <BaseLayout
-  title="Privacy Policy — Tagly"
-  description="Privacy policy for the Tagly barbershop tags app."
+  title="Privacy policy: Tagly, the barbershop tag app"
+  description="What the Tagly app and the gettagly.com website collect about you, and who to ask about it."
 >
-  <main id="main-content" class="privacy-page">
-    <div class="container">
-      <header class="privacy-header">
-        <a href="/" class="privacy-back" aria-label="Back to Tagly home"
-          >&larr; Tagly</a
-        >
-        <h1>Privacy Policy</h1>
-        <p class="privacy-updated">Last updated: May 2025</p>
-      </header>
+  <Nav base="/" />
+  <main id="top" class="tg-legal">
+    <section class="section" aria-labelledby="pp-h">
+      <div class="wrap">
+        <div class="grid">
+          <div class="span-5 stack-4">
+            <h1 id="pp-h">Privacy policy</h1>
+            <p class="muted">Updated 21 December 2026, for Tagly 4.0.</p>
+          </div>
+          <div class="span-6 start-7 tg-prose">
+            <h2>The app collects nothing</h2>
+            <p>Tagly 4.0 has no analytics, no crash reporting, no account and no ads. It sends no data about you or how you use it to us or to anyone else.</p>
+            <p>Your favourites and lists are stored on your device only. Deleting the app deletes them.</p>
 
-      <article class="privacy-content">
-        <section aria-labelledby="pp-intro">
-          <h2 id="pp-intro">Overview</h2>
-          <p>
-            Tagly ("we", "us", or "our") is committed to protecting your
-            privacy. This policy explains what information we collect, how we
-            use it, and your rights with respect to that information.
-          </p>
-        </section>
+            <h2>What the app downloads</h2>
+            <p>Tagly downloads the tag catalogue, sheet music and learning tracks from <a class="link" href="https://barbershoptags.com">barbershoptags.com</a>. Those requests go to barbershoptags.com like a visit to its website would; see its own privacy policy for what it keeps.</p>
+            <p>Some tags link to videos on YouTube or other sites. Opening one takes you to that site, under its privacy policy.</p>
 
-        <section aria-labelledby="pp-collect">
-          <h2 id="pp-collect">Information We Collect</h2>
-          <p>
-            The core functionality of the app — browsing, searching, and
-            exploring the tag database — requires no account, no sign-in, and
-            collects no personal information.
-          </p>
-          <p>
-            We may collect limited, anonymous usage data (such as crash reports)
-            to improve the app. This data does not include any personally
-            identifiable information.
-          </p>
-        </section>
+            <h2>This website</h2>
+            <p>gettagly.com uses PostHog to count page views and clicks on the App Store and Google Play links. It sets no advertising cookies.</p>
 
-        <section aria-labelledby="pp-use">
-          <h2 id="pp-use">How We Use Information</h2>
-          <p>
-            Any anonymous usage or diagnostic data we collect is used solely to
-            improve the performance and stability of the Tagly app. We do not
-            sell, trade, or share your data with third parties for marketing
-            purposes.
-          </p>
-        </section>
+            <h2>Children</h2>
+            <p>Tagly is not aimed at children under 13, and the app collects no personal information from anyone.</p>
 
-        <section aria-labelledby="pp-third-party">
-          <h2 id="pp-third-party">Third-Party Services</h2>
-          <p>
-            Tagly may include links to video recordings hosted on third-party
-            platforms (such as YouTube or Vimeo). When you follow these links,
-            you leave Tagly and are subject to the privacy policies of those
-            third-party services.
-          </p>
-          <p>
-            The tag database content is sourced from <a
-              href="https://barbershoptags.com"
-              target="_blank"
-              rel="noopener noreferrer">barbershoptags.com</a
-            >. Please refer to their privacy policy for information about how
-            they handle data.
-          </p>
-        </section>
-
-        <section aria-labelledby="pp-children">
-          <h2 id="pp-children">Children's Privacy</h2>
-          <p>
-            Tagly is not directed at children under the age of 13. We do not
-            knowingly collect personal information from children under 13.
-          </p>
-        </section>
-
-        <section aria-labelledby="pp-changes">
-          <h2 id="pp-changes">Changes to This Policy</h2>
-          <p>
-            We may update this privacy policy from time to time. We will notify
-            users of any material changes by updating the "Last updated" date at
-            the top of this page.
-          </p>
-        </section>
-
-        <section aria-labelledby="pp-contact">
-          <h2 id="pp-contact">Contact Us</h2>
-          <p>
-            If you have any questions about this privacy policy or Tagly's data
-            practices, please contact us at <a
-              href="mailto:privacy@gettagly.com">privacy@gettagly.com</a
-            >.
-          </p>
-        </section>
-      </article>
-    </div>
+            <h2>Changes and questions</h2>
+            <p>If this policy changes, the date at the top changes with it. Questions about it go to <a class="link" href="mailto:privacy@gettagly.com">privacy@gettagly.com</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <Footer />
+  <Footer base="/" />
 </BaseLayout>
 
-<style>
-  .privacy-page {
-    padding-block: 5rem 4rem;
-  }
-
-  .privacy-back {
-    display: inline-block;
-    font-family: var(--font-sans);
-    font-size: 0.9375rem;
-    font-weight: 700;
-    color: var(--color-primary);
-    text-decoration: none;
-    margin-bottom: 2rem;
-    transition: opacity var(--transition-fast);
-  }
-
-  .privacy-back:hover {
-    opacity: 0.75;
-  }
-
-  .privacy-header {
-    margin-bottom: 3rem;
-  }
-
-  .privacy-header h1 {
-    margin-bottom: 0.5rem;
-  }
-
-  .privacy-updated {
-    font-size: 0.875rem;
-    color: var(--color-on-surface-muted);
-  }
-
-  .privacy-content {
-    max-width: 72ch;
-  }
-
-  .privacy-content section {
-    margin-bottom: 2.5rem;
-  }
-
-  .privacy-content h2 {
-    font-size: 1.375rem;
-    margin-bottom: 0.875rem;
-    color: var(--color-primary);
-  }
-
-  .privacy-content p {
-    margin-bottom: 0.875rem;
-    line-height: 1.75;
-  }
-
-  .privacy-content p:last-child {
-    margin-bottom: 0;
-  }
-
-  @media (max-width: 768px) {
-    .privacy-page {
-      padding-block: 3rem 2.5rem;
-    }
-  }
+<style is:global>
+  .tg-legal > .section { height: auto; min-height: 100svh; }
+  .tg-prose { display: grid; gap: var(--s-4); }
+  .tg-prose h2 { font-size: var(--t-h3); margin-top: var(--s-6); }
+  .tg-prose h2:first-child { margin-top: 0; }
+  .tg-prose p { max-width: 62ch; }
 </style>
