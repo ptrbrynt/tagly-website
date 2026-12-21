@@ -230,3 +230,20 @@
   .tg-about img { width: 64px; height: 64px; border-radius: 15px; }
   .tg-desk { display: none; }
 }
+
+/* ---------- even gaps between sections (desktop, 1024 and up) ---------- */
+@media (min-width: 1024px) {
+  /* the pinned steps start on the section's top line like every other h2; the frame takes the screen */
+  main #learn.is-live > .mo-pc__grid { align-content: start; padding-top: var(--padt); }
+  #learn.is-live .mo-pc__visuals { aspect-ratio: auto; height: calc(100svh - var(--padt) - var(--padb)); max-height: none; }
+  #learn.is-live .mo-pc__visual--lit { aspect-ratio: auto; }
+  /* devices and questions: the row takes the whole screen, so the frame and the card reach its foot */
+  #devices .wrap > .grid, #questions .wrap > .grid { flex: 1 1 0; min-height: 0; }
+  #devices .frame--split { height: 100%; }
+  #questions .stack-4 { display: flex; flex-direction: column; }
+  #questions .tg-about { flex: 1 1 0; min-height: 0; position: relative; overflow: hidden; align-items: flex-start; }
+  #questions .tg-about .tg-about__phone { position: absolute; left: 50%; top: 152px; width: 52%; height: auto; transform: translateX(-50%);
+    border-radius: 28px; box-shadow: 0 0 0 6px #1d1a1c, 0 30px 60px -30px rgb(20 30 50 / .6); }
+}
+@media (max-width: 1023px) { #questions .tg-about .tg-about__phone { display: none; } }
+@media (min-width: 1024px) { .tg-shot { width: 1000px; } }
