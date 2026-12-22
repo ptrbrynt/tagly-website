@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#8B1F3F"/>
-  <text x="16" y="23" font-size="18" text-anchor="middle" fill="white" font-family="Georgia, serif" font-weight="bold">T</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#f8f8f6"/><rect x="0.5" y="0.5" width="99" height="99" rx="21.5" fill="none" stroke="#1d1a1c" stroke-opacity=".12"/><rect x="45" y="18" width="4" height="64" fill="#1d1a1c"/><rect x="56" y="18" width="12" height="64" fill="#1d1a1c"/></svg>
